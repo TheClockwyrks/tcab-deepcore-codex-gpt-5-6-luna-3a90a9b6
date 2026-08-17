@@ -1,0 +1,75 @@
+[
+  {
+    "op": "set_tempo",
+    "bpm": 76
+  },
+  {
+    "op": "define_track",
+    "name": "drone",
+    "instrument": "triangle"
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 0.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 2.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 4.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 6.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 8.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 10.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 12.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  },
+  {
+    "op": "add_note",
+    "track": "drone",
+    "pitch": 48,
+    "t_beats": 14.0,
+    "dur_beats": 1.0,
+    "velocity": 65
+  }
+]
